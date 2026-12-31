@@ -7,4 +7,4 @@ https://www.bilibili.com/video/BV1eg4y1V7AN/?spm_id_from=333.788.player.switch&v
 推到github上主要是为了记录代码状态，看看什么时候改动，方便追踪
 
 ### 时间及进度
-* 20261231： 学完第6个
+* 20261231： 学完第6个 
